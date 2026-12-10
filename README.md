@@ -66,7 +66,7 @@
 
 OpenAQ is a non-profit organization that focuses on collecting and sharing air quality data from around the world. By providing access to this information through their open-source platform, OpenAQ aims to empower individuals, communities, and organizations to take action towards improving air quality and public health.
 
-**Areas:** Data · Data Quality
+**Areas:** Data · Data Quality · Air Quality Data · API · Nonprofit · Open Data · Environmental Data · Research · Community - Data - Data Quality
 
 ## OpenAQ on APIs.io
 
@@ -106,7 +106,44 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Openaq Agentic Access](https://apis.io/agentic-access/openaq/openaq-agentic-access/)
+- [OpenAQ Agentic Access](https://apis.io/agentic-access/openaq/openaq-agentic-access/)
+
+#### JSON Schema (33)
+
+The data models the API reads and writes.
+
+- [AnnualDataResponse](https://apis.io/schemas/openaq/openaq-annual-data-response/)
+- [AveragesResponse](https://apis.io/schemas/openaq/openaq-averages-response/)
+- [Body_latest_get_v2_latest_get](https://apis.io/schemas/openaq/openaq-body-latest-get-v2-latest-get/)
+- [CitiesResponse](https://apis.io/schemas/openaq/openaq-cities-response/)
+- [CitiesResponseV1](https://apis.io/schemas/openaq/openaq-cities-response-v1/)
+- [CountriesResponseV1](https://apis.io/schemas/openaq/openaq-countries-response-v1/)
+- [DailyDataResponse](https://apis.io/schemas/openaq/openaq-daily-data-response/)
+- [HourlyDataResponse](https://apis.io/schemas/openaq/openaq-hourly-data-response/)
+- [InstrumentsResponse](https://apis.io/schemas/openaq/openaq-instruments-response/)
+- [LatestResponseV1](https://apis.io/schemas/openaq/openaq-latest-response-v1/)
+- [LicensesResponse](https://apis.io/schemas/openaq/openaq-licenses-response/)
+- [LocationFlagsResponse](https://apis.io/schemas/openaq/openaq-location-flags-response/)
+- [LocationsResponseV1](https://apis.io/schemas/openaq/openaq-locations-response-v1/)
+- [ManufacturersResponse](https://apis.io/schemas/openaq/openaq-manufacturers-response/)
+- [MeasurementsResponseV1](https://apis.io/schemas/openaq/openaq-measurements-response-v1/)
+- [CountriesResponse](https://apis.io/schemas/openaq/openaq-openaq-api-models-responses-countries-response/)
+- [LatestResponse](https://apis.io/schemas/openaq/openaq-openaq-api-models-responses-latest-response/)
+- [LocationsResponse](https://apis.io/schemas/openaq/openaq-openaq-api-models-responses-locations-response/)
+- [MeasurementsResponse](https://apis.io/schemas/openaq/openaq-openaq-api-models-responses-measurements-response/)
+- [ParametersResponse](https://apis.io/schemas/openaq/openaq-openaq-api-models-responses-parameters-response/)
+- [CountriesResponse](https://apis.io/schemas/openaq/openaq-openaq-api-v3-models-responses-countries-response/)
+- [LatestResponse](https://apis.io/schemas/openaq/openaq-openaq-api-v3-models-responses-latest-response/)
+- [LocationsResponse](https://apis.io/schemas/openaq/openaq-openaq-api-v3-models-responses-locations-response/)
+- [MeasurementsResponse](https://apis.io/schemas/openaq/openaq-openaq-api-v3-models-responses-measurements-response/)
+- [ParametersResponse](https://apis.io/schemas/openaq/openaq-openaq-api-v3-models-responses-parameters-response/)
+- …and 8 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Openaq Context](https://apis.io/jsonld/openaq/openaq-context/)
 
 #### Collections (29)
 
@@ -139,53 +176,62 @@ Postman and Open Collection request collections.
 - [OpenAQ Averages Slug API](https://apis.io/collections/openaq/open-openaq-slug-api/)
 - …and 4 more published on APIs.io
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [OpenAQ API Rules](https://apis.io/rules/openaq/openaq-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Openaq Authentication](https://apis.io/security/openaq/openaq-authentication/)
-- [Openaq Domain Security](https://apis.io/security/openaq/openaq-domain-security/)
-- [Openaq Vulnerability Disclosure](https://apis.io/security/openaq/openaq-vulnerability-disclosure/)
+- [OpenAQ Authentication](https://apis.io/security/openaq/openaq-authentication/)
+- [OpenAQ Domain Security](https://apis.io/security/openaq/openaq-domain-security/)
+- [OpenAQ Vulnerability Disclosure](https://apis.io/security/openaq/openaq-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Openaq Plans Pricing](https://apis.io/plans/openaq/openaq-plans-pricing/)
+- [OpenAQ Plans Pricing](https://apis.io/plans/openaq/openaq-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Openaq Rate Limits](https://apis.io/rate-limits/openaq/openaq-rate-limits/)
+- [OpenAQ Rate Limits](https://apis.io/rate-limits/openaq/openaq-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Openaq Finops](https://apis.io/finops/openaq/openaq-finops/)
+- [OpenAQ Finops](https://apis.io/finops/openaq/openaq-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://openaq.org/)
+- [Security](https://openaq.org/security)
+- [Terms of service](https://openaq.org/terms)
+- [Privacy policy](https://openaq.org/privacy/)
 - [GitHub](https://github.com/openaq)
 
 ## API Evangelist rating
 
-**Kin Score 26.8** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 31.2** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 45.0 |
-| Contract governance | 0.0 |
-| Operational transparency | 13.2 |
+| Contract quality | 52.9 |
+| Contract governance | 13.6 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 27.4** — agent-aware
+**Agent readiness 32.3** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -196,7 +242,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
 | Error Semantics | verified |
-| OpenAPI Examples | — |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -208,6 +254,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 17.6** — Horizontal (data, software, accessibility, platform)
 
