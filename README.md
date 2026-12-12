@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-OpenAQ is a non-profit organization that focuses on collecting and sharing air quality data from around the world. By providing access to this information through their open-source platform, OpenAQ aims to empower individuals, communities, and organizations to take action towards improving air quality and public health.
+OpenAQ is an environmental technology nonprofit that aggregates, harmonizes, and openly shares air quality data from monitoring stations worldwide. Through its open‑source platform and public API, OpenAQ provides free, real‑time and historical pollution measurements, enabling researchers, developers, policymakers, and community activists to analyze, visualize, and advocate for cleaner air. The organization also offers tools, documentation, and community resources to support data‑driven solutions to air‑quality inequality and to foster global collaboration on environmental health.
 
 **Areas:** Data · Data Quality · Air Quality Data · API · Nonprofit · Open Data · Environmental Data · Research · Community - Data - Data Quality
 
